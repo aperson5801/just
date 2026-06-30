@@ -1,0 +1,115 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: linear-gradient(#0f172a, #1e293b);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+/*gives text a font and create background gradient*/
+
+#page-header{ 
+    background-color: #334155; 
+    color: whitesmoke; 
+    padding: 1px; 
+    font-size: 15px; 
+    text-align: center; 
+}
+
+.hobby-title{
+    margin-top: 5px;
+    font-weight: normal;
+}
+/*gives header gox a color and styles both header and subheader text*/
+
+#main-content{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 30px;
+}
+/*gives space between all the content in the main and sections and lets them move accoring to screen space*/
+
+#game-section{
+    width: 45%;
+    color: whitesmoke;
+    text-align: center;
+    padding-right: 20px;
+}
+
+#game-section::before{
+    content: "Hobby";
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+/*makes a title that comes before section1*/
+
+.game-image{
+    width: 500px;
+    max-width: 100%;
+    border: 2px solid black;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+/*gives image a black boreder and space around text*/
+
+#game-description{
+    display: block;
+    text-align: center;
+    line-height: 1.6;
+}
+
+#reflection-section h3{
+    text-align: center;
+    font-size: 24px;
+    margin-top: 0;
+}
+/*styles the text in section2*/
+
+#page-footer{
+    background-color: #334155;
+    color: whitesmoke;
+    padding: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+/*gives the footer a different color and styles text*/
+
+#reflection-text{
+    display: block;
+    line-height: 2.2;
+    text-align: center;
+}
+
+#button-container{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#button-container button{
+    padding: 10px 20px;
+    margin: 0 10px;
+    background-color: #334155;
+    color: whitesmoke;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#button-container button:hover{
+    background-color: #475569;
+}
+
+.page{
+    width: 80%;
+    color: whitesmoke;
+    margin: 0 auto;
+}
+
+.hidden{
+    display: none;
+}
